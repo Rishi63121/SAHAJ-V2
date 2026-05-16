@@ -1,0 +1,6 @@
+# SAHAJ — Person 2: Data Generation + Model Training
+# Install: pip install -r requirements.txt
+
+scikit-learn==1.3.0
+pandas==2.0.0
+numpy==1.24.0
